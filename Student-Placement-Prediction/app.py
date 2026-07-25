@@ -3,7 +3,7 @@ import pickle
 import pandas as pd
 
 # Load trained model
-with open("model/model.pkl", "rb") as file:
+with open("Student-Placement-Prediction/model/model.pkl", "rb") as file:
     model = pickle.load(file)
 
 # App Title
