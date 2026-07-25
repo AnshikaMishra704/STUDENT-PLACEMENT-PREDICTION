@@ -8,3 +8,6 @@
 - NumPy
 - Scikit-learn
 - Streamlit
+
+## LIVE LINK
+https://student-placement-prediction-urt4f3agn5wgqz422iwnhe.streamlit.app/
